@@ -1,0 +1,10 @@
+# Ultralytics dataset config. Export from Label Studio or Roboflow in YOLO format.
+# Split by flight date so test flights are never seen in training.
+path: datasets/crop-scout
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: healthy
+  1: stressed
+  2: weed

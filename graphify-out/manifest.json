@@ -1,0 +1,128 @@
+{
+  "ml/data.yaml": {
+    "mtime": 1795476023.6339579,
+    "seen": 1795476164.2874255,
+    "ast_hash": "d7a90a9c82b9d680d2f8ca57a10eef18",
+    "semantic_hash": "d7a90a9c82b9d680d2f8ca57a10eef18"
+  },
+  "ml/train.py": {
+    "mtime": 1795476027.6819582,
+    "seen": 1795476164.2874312,
+    "ast_hash": "6f6219f68ba88930cd1f39013804d99c",
+    "semantic_hash": "6f6219f68ba88930cd1f39013804d99c"
+  },
+  "payload/crop_scout/__init__.py": {
+    "mtime": 1795475925.5379522,
+    "seen": 1795476164.2874336,
+    "ast_hash": "c3708a4735647e37c16e59ab88901d33",
+    "semantic_hash": "c3708a4735647e37c16e59ab88901d33"
+  },
+  "payload/crop_scout/dedup.py": {
+    "mtime": 1795475940.225953,
+    "seen": 1795476164.2874348,
+    "ast_hash": "dbad00415a5a3b4eff6b69a1cc573fb3",
+    "semantic_hash": "dbad00415a5a3b4eff6b69a1cc573fb3"
+  },
+  "payload/crop_scout/detector.py": {
+    "mtime": 1795475953.7259538,
+    "seen": 1795476164.2874358,
+    "ast_hash": "26fef0f28c8bd104e9fb5c7f109a1df8",
+    "semantic_hash": "26fef0f28c8bd104e9fb5c7f109a1df8"
+  },
+  "payload/crop_scout/export.py": {
+    "mtime": 1795475942.9459531,
+    "seen": 1795476164.2874367,
+    "ast_hash": "b01a7bbb3b0db71dd4a117f3737a159a",
+    "semantic_hash": "b01a7bbb3b0db71dd4a117f3737a159a"
+  },
+  "payload/crop_scout/geotag.py": {
+    "mtime": 1795475934.9899526,
+    "seen": 1795476164.287438,
+    "ast_hash": "4923e49bcaa94a3468895301b8ba3536",
+    "semantic_hash": "4923e49bcaa94a3468895301b8ba3536"
+  },
+  "payload/crop_scout/main.py": {
+    "mtime": 1795475978.3379552,
+    "seen": 1795476164.2874386,
+    "ast_hash": "1d8a813c6139f5fa7fc7651344917463",
+    "semantic_hash": "1d8a813c6139f5fa7fc7651344917463"
+  },
+  "payload/crop_scout/mavlink_link.py": {
+    "mtime": 1795475961.6899543,
+    "seen": 1795476164.2874396,
+    "ast_hash": "d9890bda17255163baa37909d105e063",
+    "semantic_hash": "d9890bda17255163baa37909d105e063"
+  },
+  "payload/crop_scout/mcu_link.py": {
+    "mtime": 1795475968.4339547,
+    "seen": 1795476164.2874403,
+    "ast_hash": "b0211a7d54c7b435081bf0daafa58e2a",
+    "semantic_hash": "b0211a7d54c7b435081bf0daafa58e2a"
+  },
+  "payload/crop_scout/sources.py": {
+    "mtime": 1795475964.8339543,
+    "seen": 1795476164.2874413,
+    "ast_hash": "430ba8f6ad8bf2e0112b864628adc124",
+    "semantic_hash": "430ba8f6ad8bf2e0112b864628adc124"
+  },
+  "payload/pyproject.toml": {
+    "mtime": 1795476014.9219575,
+    "seen": 1795476164.2874422,
+    "ast_hash": "57979d5a08f5612a0e9f90645a046af0",
+    "semantic_hash": "57979d5a08f5612a0e9f90645a046af0"
+  },
+  "payload/tests/test_dedup.py": {
+    "mtime": 1795476010.289957,
+    "seen": 1795476164.287443,
+    "ast_hash": "1417c3c7ca0a723300cf99a5671b9ecc",
+    "semantic_hash": "1417c3c7ca0a723300cf99a5671b9ecc"
+  },
+  "payload/tests/test_detector.py": {
+    "mtime": 1795476014.0299573,
+    "seen": 1795476164.2874436,
+    "ast_hash": "d1c68300edd33e5f15d2731a064608ec",
+    "semantic_hash": "d1c68300edd33e5f15d2731a064608ec"
+  },
+  "payload/tests/test_geotag.py": {
+    "mtime": 1795475984.3299556,
+    "seen": 1795476164.2874446,
+    "ast_hash": "4464c2de9f5d0c1497593d2207952804",
+    "semantic_hash": "4464c2de9f5d0c1497593d2207952804"
+  },
+  "README.md": {
+    "mtime": 1795475922.381952,
+    "seen": 1795476164.2874453,
+    "ast_hash": "c42a59ac6be8a2f50991a8efb24c5185",
+    "semantic_hash": "c42a59ac6be8a2f50991a8efb24c5185"
+  },
+  "docs/PRD.md": {
+    "mtime": 1795476065.9259605,
+    "seen": 1795476164.287446,
+    "ast_hash": "8a55a5b9527a542d141dc8947b66b7bc",
+    "semantic_hash": "8a55a5b9527a542d141dc8947b66b7bc"
+  },
+  "firmware/README.md": {
+    "mtime": 1795476033.7179585,
+    "seen": 1795476164.287447,
+    "ast_hash": "c103db5186bbadf706cfb3a242ddf42d",
+    "semantic_hash": "c103db5186bbadf706cfb3a242ddf42d"
+  },
+  "ml/README.md": {
+    "mtime": 1795476031.8779585,
+    "seen": 1795476164.2874484,
+    "ast_hash": "b367c38594febae9351a9f3065e565de",
+    "semantic_hash": "b367c38594febae9351a9f3065e565de"
+  },
+  "ml/requirements.txt": {
+    "mtime": 1795476028.5899582,
+    "seen": 1795476164.2874491,
+    "ast_hash": "92c0908b0e5bd584fa2cca737290b19e",
+    "semantic_hash": "92c0908b0e5bd584fa2cca737290b19e"
+  },
+  "payload/requirements.txt": {
+    "mtime": 1795475924.789952,
+    "seen": 1795476164.28745,
+    "ast_hash": "e35865cac65091bd7eda22f38de7c282",
+    "semantic_hash": "e35865cac65091bd7eda22f38de7c282"
+  }
+}

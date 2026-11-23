@@ -1,0 +1,7 @@
+numpy>=1.26
+opencv-python-headless>=4.9
+onnxruntime>=1.17
+pymavlink>=2.4.41
+pyserial>=3.5
+pytest>=8.0
+# On the Pi 5 also install: picamera2 (apt: python3-picamera2) and the Hailo runtime (hailo-all)

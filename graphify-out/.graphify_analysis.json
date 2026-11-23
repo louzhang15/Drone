@@ -1,0 +1,372 @@
+{
+  "communities": {
+    "0": [
+      "docs_prd",
+      "docs_prd_airframe",
+      "docs_prd_airspace_check",
+      "docs_prd_fr_2",
+      "docs_prd_fr_4",
+      "docs_prd_fr_5",
+      "docs_prd_fr_9",
+      "docs_prd_m_bench",
+      "docs_prd_m_data",
+      "docs_prd_m_demo",
+      "docs_prd_m_field",
+      "docs_prd_m_first",
+      "docs_prd_m_hw",
+      "docs_prd_m_link",
+      "docs_prd_m_train",
+      "docs_prd_metric_int8_loss",
+      "docs_prd_metric_map_ready",
+      "docs_prd_metric_recall",
+      "docs_prd_ml_classes",
+      "docs_prd_ml_dataset",
+      "docs_prd_ml_int8",
+      "docs_prd_ml_labelling",
+      "docs_prd_ml_review_queue",
+      "docs_prd_ml_yolo",
+      "docs_prd_nfr_2",
+      "docs_prd_nfr_3",
+      "docs_prd_nfr_4",
+      "docs_prd_nfr_5",
+      "docs_prd_nfr_7",
+      "docs_prd_nfr_8",
+      "docs_prd_open_questions",
+      "docs_prd_payload_power",
+      "docs_prd_pilot_certificate",
+      "docs_prd_privacy_blur",
+      "docs_prd_r_brownout",
+      "docs_prd_r_data",
+      "docs_prd_r_mass",
+      "docs_prd_r_quant",
+      "docs_prd_r_winter",
+      "docs_prd_split_by_flight",
+      "docs_prd_transport_canada",
+      "ml_readme_fp32_vs_int8",
+      "payload_crop_scout_mcu_link_mculink_low_power",
+      "pkg_crop_scout"
+    ],
+    "1": [
+      "argparse",
+      "json",
+      "namespace",
+      "path",
+      "pathlib",
+      "payload_crop_scout_dedup",
+      "payload_crop_scout_dedup_deduplicator",
+      "payload_crop_scout_dedup_deduplicator_add",
+      "payload_crop_scout_dedup_deduplicator_confirmed",
+      "payload_crop_scout_dedup_deduplicator_init",
+      "payload_crop_scout_dedup_geodetection",
+      "payload_crop_scout_dedup_plant",
+      "payload_crop_scout_dedup_rationale_1",
+      "payload_crop_scout_dedup_rationale_32",
+      "payload_crop_scout_export",
+      "payload_crop_scout_export_rationale_1",
+      "payload_crop_scout_export_to_geojson",
+      "payload_crop_scout_export_write_geojson",
+      "payload_crop_scout_geotag_intrinsics_from_fov",
+      "payload_crop_scout_main",
+      "payload_crop_scout_main_main",
+      "payload_crop_scout_main_parse_args",
+      "payload_crop_scout_main_rationale_1",
+      "payload_tests_test_dedup",
+      "payload_tests_test_dedup_det",
+      "payload_tests_test_dedup_test_different_classes_never_merge",
+      "payload_tests_test_dedup_test_far_detections_stay_separate",
+      "payload_tests_test_dedup_test_geojson_uses_lon_lat_order",
+      "payload_tests_test_dedup_test_same_plant_across_frames_merges"
+    ],
+    "2": [
+      "docs_prd_fr_3",
+      "math",
+      "payload_crop_scout_geotag",
+      "payload_crop_scout_geotag_body_to_ned",
+      "payload_crop_scout_geotag_distance_m",
+      "payload_crop_scout_geotag_intrinsics",
+      "payload_crop_scout_geotag_pixel_to_latlon",
+      "payload_crop_scout_geotag_pose",
+      "payload_crop_scout_geotag_rationale_1",
+      "payload_crop_scout_geotag_rationale_39",
+      "payload_crop_scout_geotag_rationale_51",
+      "payload_crop_scout_geotag_rationale_66",
+      "payload_crop_scout_mavlink_link_mavlinklink_pose",
+      "payload_crop_scout_mavlink_link_rationale_48",
+      "payload_tests_test_geotag",
+      "payload_tests_test_geotag_test_center_pixel_is_below_drone",
+      "payload_tests_test_geotag_test_image_right_is_east_when_facing_north",
+      "payload_tests_test_geotag_test_image_top_is_east_when_facing_east",
+      "payload_tests_test_geotag_test_image_top_is_north_when_facing_north",
+      "payload_tests_test_geotag_test_nose_down_pitch_moves_center_forward",
+      "payload_tests_test_geotag_test_ray_above_horizon_returns_none"
+    ],
+    "3": [
+      "dataclasses",
+      "numpy",
+      "payload_crop_scout_detector",
+      "payload_crop_scout_detector_decode_yolov8",
+      "payload_crop_scout_detector_detection",
+      "payload_crop_scout_detector_detection_center",
+      "payload_crop_scout_detector_nms",
+      "payload_crop_scout_detector_onnxdetector",
+      "payload_crop_scout_detector_onnxdetector_call",
+      "payload_crop_scout_detector_onnxdetector_init",
+      "payload_crop_scout_detector_py_ndarray",
+      "payload_crop_scout_detector_rationale_1",
+      "payload_crop_scout_detector_rationale_47",
+      "payload_crop_scout_init",
+      "payload_crop_scout_init_rationale_1",
+      "payload_requirements",
+      "payload_tests_test_detector",
+      "payload_tests_test_detector_test_decode_drops_low_confidence",
+      "payload_tests_test_detector_test_decode_keeps_best_box_and_scales"
+    ],
+    "4": [
+      "docs_prd_fr_7",
+      "docs_prd_geofence_rth",
+      "docs_prd_mavlink",
+      "docs_prd_microcontroller",
+      "docs_prd_ml_tinyml",
+      "docs_prd_nfr_6",
+      "docs_prd_payload_isolation",
+      "docs_prd_pixhawk_6c",
+      "docs_prd_px4",
+      "docs_prd_raspberry_pi_5",
+      "firmware_readme",
+      "firmware_readme_mcu_ino",
+      "firmware_readme_mcu_json_line",
+      "payload_crop_scout_mcu_link_mculink",
+      "payload_crop_scout_mcu_link_mculink_init",
+      "payload_crop_scout_mcu_link_mculink_run",
+      "payload_crop_scout_mcu_link_mculink_stop"
+    ],
+    "5": [
+      "docs_prd_fr_6",
+      "docs_prd_qgroundcontrol",
+      "payload_crop_scout_mavlink_link",
+      "payload_crop_scout_mavlink_link_mavlinklink",
+      "payload_crop_scout_mavlink_link_mavlinklink_init",
+      "payload_crop_scout_mavlink_link_mavlinklink_run",
+      "payload_crop_scout_mavlink_link_mavlinklink_send_count",
+      "payload_crop_scout_mavlink_link_mavlinklink_send_text",
+      "payload_crop_scout_mavlink_link_mavlinklink_start",
+      "payload_crop_scout_mavlink_link_mavlinklink_stop",
+      "payload_crop_scout_mavlink_link_rationale_1",
+      "payload_crop_scout_mavlink_link_rationale_55",
+      "payload_crop_scout_mcu_link",
+      "payload_crop_scout_mcu_link_rationale_1",
+      "threading",
+      "time"
+    ],
+    "6": [
+      "docs_prd_ai_hat_hailo_8l",
+      "docs_prd_metric_map",
+      "docs_prd_ml_hailo_dfc",
+      "docs_prd_nfr_1",
+      "ml_readme",
+      "ml_readme_hailo_compile",
+      "ml_requirements",
+      "ml_train",
+      "ml_train_main",
+      "ml_train_rationale_1",
+      "payload_crop_scout_detector_hailodetector",
+      "payload_crop_scout_detector_hailodetector_init",
+      "payload_crop_scout_detector_rationale_81",
+      "ultralytics"
+    ],
+    "7": [
+      "docs_prd_fr_8",
+      "payload_crop_scout_mavlink_link_fakelink",
+      "payload_crop_scout_mavlink_link_fakelink_init",
+      "payload_crop_scout_mavlink_link_fakelink_pose",
+      "payload_crop_scout_mavlink_link_fakelink_send_count",
+      "payload_crop_scout_mavlink_link_fakelink_send_text",
+      "payload_crop_scout_mavlink_link_fakelink_start",
+      "payload_crop_scout_mavlink_link_fakelink_stop",
+      "payload_crop_scout_mavlink_link_rationale_63",
+      "readme",
+      "readme_bench_quickstart",
+      "readme_roadmap"
+    ],
+    "8": [
+      "docs_prd_camera_module_3",
+      "docs_prd_fr_1",
+      "docs_prd_r_vibration",
+      "payload_crop_scout_sources",
+      "payload_crop_scout_sources_picamera_frames",
+      "payload_crop_scout_sources_py_ndarray",
+      "payload_crop_scout_sources_rationale_1",
+      "payload_crop_scout_sources_video_frames",
+      "typing"
+    ],
+    "9": [
+      "ml_data",
+      "ml_data_names",
+      "ml_data_names_0",
+      "ml_data_names_1",
+      "ml_data_names_2",
+      "ml_data_path",
+      "ml_data_test",
+      "ml_data_train",
+      "ml_data_val"
+    ]
+  },
+  "cohesion": {
+    "0": 0.07293868921775898,
+    "1": 0.16995073891625614,
+    "2": 0.23333333333333334,
+    "3": 0.1871345029239766,
+    "4": 0.1323529411764706,
+    "5": 0.13333333333333333,
+    "6": 0.15384615384615385,
+    "7": 0.16666666666666666,
+    "8": 0.2777777777777778,
+    "9": 0.2222222222222222
+  },
+  "gods": [
+    {
+      "id": "docs_prd",
+      "label": "PRD: Edge-ML Crop Scout Drone",
+      "degree": 58
+    },
+    {
+      "id": "payload_crop_scout_main_main",
+      "label": "main()",
+      "degree": 19
+    },
+    {
+      "id": "payload_crop_scout_geotag_pixel_to_latlon",
+      "label": "pixel_to_latlon()",
+      "degree": 17
+    },
+    {
+      "id": "payload_crop_scout_geotag_pose",
+      "label": "Pose",
+      "degree": 16
+    },
+    {
+      "id": "payload_crop_scout_mavlink_link_mavlinklink",
+      "label": "MavlinkLink",
+      "degree": 14
+    },
+    {
+      "id": "payload_crop_scout_dedup_deduplicator",
+      "label": "Deduplicator",
+      "degree": 13
+    },
+    {
+      "id": "payload_crop_scout_mavlink_link_fakelink",
+      "label": "FakeLink",
+      "degree": 12
+    },
+    {
+      "id": "payload_crop_scout_detector_decode_yolov8",
+      "label": "decode_yolov8()",
+      "degree": 11
+    },
+    {
+      "id": "payload_crop_scout_detector_hailodetector",
+      "label": "HailoDetector",
+      "degree": 9
+    },
+    {
+      "id": "payload_crop_scout_geotag_distance_m",
+      "label": "distance_m()",
+      "degree": 9
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Deduplicator",
+      "target": "FR-4 merge duplicate detections",
+      "source_files": [
+        "payload/crop_scout/dedup.py",
+        "docs/PRD.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "implements",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (code \u2194 doc); connects across different repos/directories; bridges separate communities; peripheral node `FR-4 merge duplicate detections` unexpectedly reaches hub `Deduplicator`"
+    },
+    {
+      "source": "pixel_to_latlon()",
+      "target": "NFR-7 geotag accuracy 1.5 m",
+      "source_files": [
+        "payload/crop_scout/geotag.py",
+        "docs/PRD.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "implements",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (code \u2194 doc); connects across different repos/directories; bridges separate communities; peripheral node `NFR-7 geotag accuracy 1.5 m` unexpectedly reaches hub `pixel_to_latlon()`"
+    },
+    {
+      "source": "names",
+      "target": "Classes: healthy, stressed, weed",
+      "source_files": [
+        "ml/data.yaml",
+        "docs/PRD.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "implements",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (code \u2194 doc); connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Train and quantize (Feb-Apr 2027)",
+      "target": "main()",
+      "source_files": [
+        "docs/PRD.md",
+        "ml/train.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (code \u2194 doc); connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "main()",
+      "target": "mAP@0.5 at least 0.60",
+      "source_files": [
+        "ml/train.py",
+        "docs/PRD.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (code \u2194 doc); connects across different repos/directories; peripheral node `mAP@0.5 at least 0.60` unexpectedly reaches hub `main()`"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `PRD: Edge-ML Crop Scout Drone` connect `Community 0` to `Community 2`, `Community 4`, `Community 5`, `Community 6`, `Community 7`, `Community 8`?",
+      "why": "High betweenness centrality (0.528) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 4 inferred relationships involving `main()` (e.g. with `FR-9 save raw frames` and `.add()`) actually correct?",
+      "why": "`main()` has 4 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `NFR-2 latency 150 ms`, `NFR-5 flight time loss 20%`, `NFR-8 boot to ready 60 s` to the rest of the system?",
+      "why": "7 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07293868921775898 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `main()` connect `Community 1` to `Community 0`, `Community 2`, `Community 3`, `Community 5`, `Community 7`, `Community 8`?",
+      "why": "High betweenness centrality (0.125) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 2 inferred relationships involving `pixel_to_latlon()` (e.g. with `FR-3 geotag from MAVLink` and `NFR-7 geotag accuracy 1.5 m`) actually correct?",
+      "why": "`pixel_to_latlon()` has 2 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 4` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.1323529411764706 - nodes in this community are weakly interconnected."
+    }
+  ]
+}
